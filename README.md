@@ -10,33 +10,33 @@ The project demonstrates how raw banking data can be structured into a relationa
 
 This project simulates a banking analytics environment for **Bank Misr**, covering several core banking operations:
 
-* 🏦 Branches
-* 👥 Customers
-* 💳 Accounts
-* 💰 Loans
-* 🔄 Transactions
+- 🏦 Branches
+- 👥 Customers
+- 💳 Accounts
+- 💰 Loans
+- 🔄 Transactions
 
 The analysis focuses on understanding:
 
-* Customer financial profiles
-* Account balances and account types
-* Loan distribution and status
-* Transaction activity and channels
-* Branch performance
-* Banking customer and financial KPIs
+- Customer financial profiles
+- Account balances and account types
+- Loan distribution and status
+- Transaction activity and channels
+- Branch performance
+- Banking customer and financial KPIs
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-| Tool                   | Purpose                                       |
-| ---------------------- | --------------------------------------------- |
-| **SQL Server**         | Database creation, data management & analysis |
-| **SQL**                | Queries, Joins, Aggregations & Views          |
-| **Microsoft Excel**    | Data analysis & dashboarding                  |
-| **Power Query**        | Data preparation and transformation           |
-| **Pivot Tables**       | Aggregation and KPI analysis                  |
-| **Data Visualization** | Presenting banking insights                   |
+| Tool | Purpose |
+|---|---|
+| **SQL Server** | Database creation, data management & analysis |
+| **SQL** | Queries, Joins, Aggregations & Views |
+| **Microsoft Excel** | Data analysis & dashboarding |
+| **Power Query** | Data preparation and transformation |
+| **Pivot Tables** | Aggregation and KPI analysis |
+| **Data Visualization** | Presenting banking insights |
 
 ---
 
@@ -45,81 +45,69 @@ The analysis focuses on understanding:
 The database was designed using a relational structure consisting of five main tables:
 
 ### 1. BRANCHES
-
 Contains information about bank branches.
 
 **Key fields:**
-
-* Branch_ID
-* Branch_Name
-* City
-* Employees_Count
-* Open_Date
+- Branch_ID
+- Branch_Name
+- City
+- Employees_Count
+- Open_Date
 
 ### 2. CUSTOMERS
-
 Contains customer demographic and financial information.
 
 **Key fields:**
-
-* Customer_ID
-* Full_Name
-* Gender
-* Birth_Date
-* City
-* Job_Title
-* Monthly_Income
-* Segment
-* Join_Date
+- Customer_ID
+- Full_Name
+- Gender
+- Birth_Date
+- City
+- Job_Title
+- Monthly_Income
+- Segment
+- Join_Date
 
 ### 3. ACCOUNTS
-
 Contains customer account information.
 
 **Key fields:**
-
-* Account_ID
-* Customer_ID
-* Branch_ID
-* Account_Type
-* Open_Date
-* Balance
-* Interest_Rate
+- Account_ID
+- Customer_ID
+- Branch_ID
+- Account_Type
+- Open_Date
+- Balance
+- Interest_Rate
 
 ### 4. LOANS
-
 Contains customer loan information.
 
 **Key fields:**
-
-* Loan_ID
-* Customer_ID
-* Loan_Type
-* Loan_Amount
-* Interest_Rate
-* Installment_Value
-* Loan_Status
-* Start_Date
-* End_Date
+- Loan_ID
+- Customer_ID
+- Loan_Type
+- Loan_Amount
+- Interest_Rate
+- Installment_Value
+- Loan_Status
+- Start_Date
+- End_Date
 
 ### 5. TRANSACTIONS
-
 Contains banking transaction records.
 
 **Key fields:**
-
-* Transaction_ID
-* Account_ID
-* Transaction_Date
-* Transaction_Type
-* Channel
-* Amount
+- Transaction_ID
+- Account_ID
+- Transaction_Date
+- Transaction_Type
+- Channel
+- Amount
 
 ---
 
 ## 🔗 Database Relationships
-
-The database follows a relational model where:
 
 ```text
 BRANCHES
@@ -135,10 +123,10 @@ ACCOUNTS
 
 ### Main Relationships
 
-* One **Customer** can have multiple Accounts.
-* One **Branch** can have multiple Accounts.
-* One **Customer** can have multiple Loans.
-* One **Account** can have multiple Transactions.
+- One **Customer** can have multiple Accounts.
+- One **Branch** can have multiple Accounts.
+- One **Customer** can have multiple Loans.
+- One **Account** can have multiple Transactions.
 
 Primary keys and foreign keys were used to maintain data integrity.
 
@@ -152,52 +140,46 @@ The SQL Server part of the project includes database creation, data loading, rel
 
 Created a `Customer_Overview` view to combine customer information with:
 
-* Total number of accounts
-* Total account balance
-* Total number of loans
-* Total loan amount
+- Total number of accounts
+- Total account balance
+- Total number of loans
+- Total loan amount
 
 This provides a consolidated financial overview for each customer.
-
----
 
 ### 🔹 Transaction Details
 
 Created a `Transaction_Details` view combining:
 
-* Transaction information
-* Account information
-* Customer name
-* Branch name
+- Transaction information
+- Account information
+- Customer name
+- Branch name
 
 This makes transaction-level analysis easier without repeatedly writing multiple joins.
-
----
 
 ### 🔹 Branch Performance
 
 Created a `Branch_Performance` view to evaluate branches based on:
 
-* Total accounts
-* Total branch balance
-* Branch location
-* Number of employees
+- Total accounts
+- Total branch balance
+- Branch location
+- Number of employees
 
 The results can be used to compare branches and identify higher-performing locations.
-
----
 
 ### 🔹 Loan Summary
 
 Created a `Loan_Summary` view containing:
 
-* Customer information
-* Loan type
-* Loan amount
-* Installment value
-* Loan status
-* Start date
-* End date
+- Customer information
+- Loan type
+- Loan amount
+- Installment value
+- Loan status
+- Start date
+- End date
 
 The view also allows filtering loans by status, such as active loans.
 
@@ -209,13 +191,13 @@ The Excel analysis was used to transform the banking data into business-focused 
 
 The analysis covers areas such as:
 
-* 🏦 Branch Balance
-* 💰 Total Account Balance
-* 💳 Transaction Amount
-* 💵 Total Loan Amount
-* 🔄 Transaction Channels
-* 📊 Average Transaction Amount
-* 🏢 Branch Performance
+- 🏦 Branch Balance
+- 💰 Total Account Balance
+- 💳 Transaction Amount
+- 💵 Total Loan Amount
+- 🔄 Transaction Channels
+- 📊 Average Transaction Amount
+- 🏢 Branch Performance
 
 The dashboard is designed to provide a high-level view of the bank's financial and operational performance.
 
@@ -240,19 +222,15 @@ This project was designed to answer questions such as:
 ## 💡 Key Analytical Areas
 
 ### Customer Analytics
-
 Understanding customer demographics, income levels, segments, accounts and loans.
 
 ### Branch Analytics
-
 Comparing branches based on account counts and total balances.
 
 ### Loan Analytics
-
 Analyzing loan amounts, loan types, installments and loan statuses.
 
 ### Transaction Analytics
-
 Analyzing transaction amounts, transaction types and banking channels.
 
 ---
@@ -263,9 +241,7 @@ Analyzing transaction amounts, transaction types and banking channels.
 Bank-Misr-Banking-Analytics/
 │
 ├── BANK MISR(1).sql
-│
 ├── Bank Misr(1).xlsx
-│
 └── README.md
 ```
 
@@ -315,27 +291,25 @@ After loading the data, execute the analytical queries and views to explore the 
 
 ## 📚 SQL Concepts Demonstrated
 
-This project demonstrates practical use of:
-
-* `CREATE DATABASE`
-* `CREATE TABLE`
-* Primary Keys
-* Foreign Keys
-* Constraints
-* `BULK INSERT`
-* `SELECT`
-* `WHERE`
-* `JOIN`
-* `LEFT JOIN`
-* `GROUP BY`
-* Aggregate Functions
-* `COUNT`
-* `SUM`
-* `ISNULL`
-* `DISTINCT`
-* `ORDER BY`
-* SQL Views
-* Relational Data Modeling
+- `CREATE DATABASE`
+- `CREATE TABLE`
+- Primary Keys
+- Foreign Keys
+- Constraints
+- `BULK INSERT`
+- `SELECT`
+- `WHERE`
+- `JOIN`
+- `LEFT JOIN`
+- `GROUP BY`
+- Aggregate Functions
+- `COUNT`
+- `SUM`
+- `ISNULL`
+- `DISTINCT`
+- `ORDER BY`
+- SQL Views
+- Relational Data Modeling
 
 ---
 
@@ -343,14 +317,14 @@ This project demonstrates practical use of:
 
 Through this project, I practiced:
 
-* Designing a relational database
-* Working with multiple related tables
-* Writing SQL queries for business analysis
-* Creating reusable SQL Views
-* Combining customer, account, loan and transaction data
-* Performing financial and branch-level analysis
-* Preparing analytical data for visualization
-* Building business-focused dashboards
+- Designing a relational database
+- Working with multiple related tables
+- Writing SQL queries for business analysis
+- Creating reusable SQL Views
+- Combining customer, account, loan and transaction data
+- Performing financial and branch-level analysis
+- Preparing analytical data for visualization
+- Building business-focused dashboards
 
 ---
 
@@ -362,13 +336,13 @@ Aspiring Data Analyst | SQL | Excel | Power BI
 
 Currently developing practical skills in:
 
-* SQL Server
-* Microsoft Excel
-* Power BI
-* Data Cleaning
-* Data Analysis
-* Data Visualization
-* Business Intelligence
+- SQL Server
+- Microsoft Excel
+- Power BI
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Business Intelligence
 
 ---
 
@@ -377,5 +351,3 @@ Currently developing practical skills in:
 This project is part of my **Data Analytics learning journey**, with a focus on building practical projects that combine **SQL database analysis with business-oriented reporting and visualization**.
 
 If you find this project useful, feel free to ⭐ the repository.
-
- 
