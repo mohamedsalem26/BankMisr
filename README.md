@@ -201,6 +201,8 @@ The analysis covers areas such as:
 
 The dashboard is designed to provide a high-level view of the bank's financial and operational performance.
 
+![Bank Misr Banking Performance Dashboard](2-bankmisr-dash.jpg)
+
 ---
 
 ## 🎯 Business Questions
